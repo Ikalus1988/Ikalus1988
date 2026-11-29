@@ -21,13 +21,15 @@
 - 🔍 **Quality machinery** — a provenance gate in CI (a cited source must resolve), an opt-in auto-merge channel for lesson PRs, **four required checks** on `main`, a behavioural e2e in a real host and real Chromium, and two weekly audits that fail when a gate stops firing or an automation stops producing
 - 📄 **[state-of-the-repo](https://github.com/Ikalus1988/MisakaNet/blob/main/docs/maintainer/state-of-the-repo.md)** — what runs, which gates can be trusted, and what needs a human decision, so a second maintainer can pick this up without anyone's private notes
 
-**Also:**
+**Also, and recently:**
 
+- **[Decompile-pcode](https://github.com/Ikalus1988/Decompile-pcode)** — FANUC KAREL p-code (`.pc`, LZSS `FE EF 00 01`) → recompilable `.kl` source. The design constraint is the interesting part: **a quality gate drives the reconstruction** — the rebuilt `.kl` must recompile under KTRANS *and* keep the original's semantic fingerprint (strings, constants), so "it looks right" never counts.
+- **[ai-robot-backup-checker-feedback](https://github.com/Ikalus1988/ai-robot-backup-checker-feedback)** — a robot-programme check & convert tool, **release artifacts only**, with one deliberate exception: the telemetry receiver (Cloudflare Worker + D1) is source-visible so it can be audited. Client source stays internal; the repo carries no real Cloudflare identifiers.
 - **[fatal-guard](https://github.com/Ikalus1988/MisakaNet/tree/main/packages/fatal-guard)** — capture fatal crashes in Node.js without patching upstream. Zero deps.
 - **[misakanet-core](https://github.com/Ikalus1988/misakanet-core)** — zero-dependency BM25 + RRF search engine. `pip install misakanet-core`
 - **[pensieve](https://github.com/Ikalus1988/pensieve)** — procedural memory for agents: validated routines as YAML cards over SQLite FTS5, injected as a *path + anchor* instead of a wall of text.
-- **[工业 RAG 知识库](https://ikalus1988.github.io/rag-journey/)** — hybrid retrieval over 190+ FANUC robot manuals, 230k+ chunks. Journal public, corpus private.
 - 🐚 **[pre-commit-dco](https://github.com/Ikalus1988/pre-commit-dco)** — 43 行 Python，独立验证 DCO sign-off。The [upstream fight](https://ikalus1988.github.io/cases/check-dco-pre-commit-battle.html) is public.
+- **[工业 RAG 知识库](https://ikalus1988.github.io/rag-journey/)** — hybrid retrieval over 190+ FANUC robot manuals, 230k+ chunks. Journal public, corpus private.
 
 ## 🚀 Try it
 
