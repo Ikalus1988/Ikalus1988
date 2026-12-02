@@ -1,4 +1,4 @@
-# Ikalus1988
+# Eric (Ikalus)
 
 I build AI-agent infrastructure and industrial systems that can be audited: failure memory for coding agents, retrieval over robot manuals, and a format-first kernel for a robot cell simulator. The rule across all of them is the same — every answer, action and claim carries evidence, or it does not ship.
 
@@ -28,4 +28,4 @@ A Rust kernel that reads and writes ROBOGUIDE cell formats without the original 
 
 Open to technical discussions and Staff / AI-Infrastructure opportunities.
 
-**eric_jia2008@foxmail.com** · [LinkedIn](https://www.linkedin.com/in/%E6%81%92%E9%BE%99-%E8%B4%BE-8b81b9104/) · [Portfolio](https://ikalus1988.github.io) · [GitHub](https://github.com/Ikalus1988) · [X](https://x.com/emeifeng1990)
+**eric@misakanet.org** · [LinkedIn](https://www.linkedin.com/in/%E6%81%92%E9%BE%99-%E8%B4%BE-8b81b9104/) · [Portfolio](https://ikalus1988.github.io) · [X](https://x.com/emeifeng1990)
