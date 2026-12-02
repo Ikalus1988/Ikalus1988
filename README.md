@@ -28,4 +28,4 @@ A Rust kernel that reads and writes ROBOGUIDE cell formats without the original 
 
 Open to technical discussions and Staff / AI-Infrastructure opportunities.
 
-**eric_jia2008@foxmail.com** · [Portfolio](https://ikalus1988.github.io) · [GitHub](https://github.com/Ikalus1988) · [X](https://x.com/emeifeng1990)
+**eric_jia2008@foxmail.com** · [LinkedIn](https://www.linkedin.com/in/%E6%81%92%E9%BE%99-%E8%B4%BE-8b81b9104/) · [Portfolio](https://ikalus1988.github.io) · [GitHub](https://github.com/Ikalus1988) · [X](https://x.com/emeifeng1990)
