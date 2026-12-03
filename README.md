@@ -10,8 +10,8 @@ A Git-backed MCP knowledge base of verified debugging lessons: **1,200 lessons, 
 ### Industrial RAG — retrieval over FANUC robot manuals
 Feishu-native RAG over **190+ manuals and 230k+ chunks**, with hybrid BM25 + vector retrieval, entity indexes, RRF fusion and a four-layer quality loop. Lookup measured **120–360× faster** than the manual workflow it replaced. Corpus stays private; the build journal and the design trade-offs are public.
 
-### rgx — a format-first robot OLP kernel
-A Rust kernel that reads and writes ROBOGUIDE cell formats without the original application. **Format round-trip is the gate**: a file must come back byte-identical before anything is built on top of it. **46 MCP tools across 4 channels** expose the cell simulator to agents, while any write to a real cell keeps a human at the decision point.
+### ROBOGUIDE stack — a format-first kernel + MCP control
+Two layers on one interface. **rgx** is a Rust kernel that reads and writes ROBOGUIDE cell formats without the original application; format round-trip is the gate, and a file must come back byte-identical before anything is built on top of it. **roboguide-mcp** exposes **46 MCP tools across 4 channels** so an agent can reach a real cell simulator — while any write to a real cell keeps a human at the decision point.
 
 ## Also shipping
 
