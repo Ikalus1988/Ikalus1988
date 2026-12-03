@@ -5,7 +5,7 @@ I build AI-agent infrastructure and industrial systems that can be audited: fail
 ## Three systems
 
 ### [MisakaNet](https://misakanet.org) — failure memory for coding agents
-A Git-backed MCP knowledge base of verified debugging lessons: **1,200 lessons, 568 stars, 13 hosted clients, #13 of 2,074 on Glama**. The architecture is the point — a provenance gate in CI rejects a cited source that does not resolve, four required checks run on `main`, and the corpus plus every benchmark query set is published with per-file SHA-256 so a retrieval number can be re-run without asking anyone.
+A Git-backed MCP knowledge base of verified debugging lessons: **1.2k+ lessons, 568 stars, 13 hosted clients, #13 of 2,074 on Glama**. The architecture is the point — a provenance gate in CI rejects a cited source that does not resolve, four required checks run on `main`, and the corpus plus every benchmark query set is published with per-file SHA-256 so a retrieval number can be re-run without asking anyone.
 
 ### Industrial RAG — retrieval over FANUC robot manuals
 Feishu-native RAG over **190+ manuals and 230k+ chunks**, with hybrid BM25 + vector retrieval, entity indexes, RRF fusion and a four-layer quality loop. Lookup measured **120–360× faster** than the manual workflow it replaced. Corpus stays private; the build journal and the design trade-offs are public.
