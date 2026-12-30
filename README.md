@@ -9,7 +9,7 @@ I build AI-agent infrastructure and industrial systems that can be audited: fail
 ### [MisakaNet](https://misakanet.org) — failure memory for coding agents
 A Git-backed MCP knowledge base of verified debugging lessons. The architecture is the point — a provenance gate in CI rejects a cited source that does not resolve, four required checks run on `main`, and the corpus plus every benchmark query set is published with per-file SHA-256 so a retrieval number can be re-run without asking anyone.
 
-**Proof:** 1.4k+ verified lessons · 500+ GitHub stars · 13 hosted clients · [Glama #13 of 2,074](https://glama.ai/mcp/connectors/org.misakanet/misaka-net) (Dec 2026).
+**Proof:** 1.5k+ verified lessons · 500+ GitHub stars · 13 hosted clients · [Glama #13 of 2,074](https://glama.ai/mcp/connectors/org.misakanet/misaka-net) (Dec 2026).
 
 ### Industrial RAG — retrieval over FANUC robot manuals
 Feishu-native RAG over **190+ manuals and 230k+ chunks**, with hybrid BM25 + vector retrieval, entity indexes, RRF fusion and a four-layer quality loop. Lookup measured **120–360× faster** than the manual workflow it replaced (2026 measurements).
@@ -34,6 +34,6 @@ Feishu-native RAG over **190+ manuals and 230k+ chunks**, with hybrid BM25 + vec
 
 ## Contact
 
-Open to **Staff Engineer / AI Infrastructure** roles. Start with the [case studies](https://ikalus1988.github.io/#cases) or [architecture notes](https://ikalus1988.github.io/architecture/).
+Open to **AI Infrastructure** roles. Start with the [case studies](https://ikalus1988.github.io/#cases) or [architecture notes](https://ikalus1988.github.io/architecture/).
 
 **eric@misakanet.org** · [LinkedIn](https://www.linkedin.com/in/%E6%81%92%E9%BE%99-%E8%B4%BE-8b81b9104/) · [Portfolio](https://ikalus1988.github.io) · [X](https://x.com/emeifeng1990)
